@@ -66,7 +66,9 @@ export default defineConfig({
           'voice-presentation',
           'business-contact',
           'database',
+          'businessman',
         ],
+        'material-symbols': ['local-police'],
       },
     }),
 
