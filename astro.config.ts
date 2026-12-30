@@ -68,7 +68,16 @@ export default defineConfig({
           'database',
           'businessman',
         ],
-        'material-symbols': ['local-police'],
+        'material-symbols': [
+          'local-police',
+          'groups',
+          'health-metrics',
+          'auto-towing',
+          'forklift',
+          'newspaper',
+          'calendar-today',
+          'sports-esports',
+        ],
       },
     }),
 
