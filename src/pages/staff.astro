@@ -1,0 +1,79 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import Features2 from '~/components/widgets/Features2.astro';
+
+const metadata = {
+  title: 'Pricing',
+  description:
+    'Pricing page demo built with AstroWind: tiered plans, feature comparison, steps and FAQs styled with Tailwind CSS.',
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- HeroText Widget ******************* -->
+
+  <HeroText
+    tagline=""
+    title="Motor Maven Staff Team"
+    subtitle="The crew of dedicated folk keeping motormaven running"
+  />
+  <Features2
+    id="features"
+    items={[
+      {
+        title: 'Tac',
+        description: 'Owner of Motor Maven, Board of Directors',
+        icon: 'tac',
+      },
+      {
+        title: 'Milez',
+        description: 'Board of Directors, Head Admin',
+        icon: 'milez',
+      },
+      {
+        title: 'Z',
+        description: 'Board of Directors, Human Resources',
+        icon: 'z',
+      },
+      {
+        title: 'Chris',
+        description: 'Board of Directors',
+        icon: 'chris',
+      },
+      {
+        title: 'Rocker',
+        description: 'Mentor',
+        icon: 'rocker',
+      },
+      {
+        title: 'Department of Transportation',
+        description:
+          'Do you have a passion for helping others? Want to challenge yourself and your skills? Or want to help those that do? Join our team of talented operators today!',
+        icon: 'material-symbols:auto-towing',
+      },
+      {
+        title: 'Public Works',
+        description:
+          'Do you want to help keep the community moving? Have a passion for public transit? Or enjoy keeping the streets clean? If so, Motor Maven Public Works might be for you!',
+        icon: 'material-symbols:forklift',
+      },
+      {
+        title: 'Motor Maven News Network',
+        description:
+          "Are you tapped into the community? Do you want to help tell the community's story? Want to make your mark? Become a news anchor for Motor Maven News Network today!",
+        icon: 'material-symbols:newspaper',
+      },
+      {
+        title: 'Motor Maven Event Planners',
+        description:
+          'Do you have ideas that you think are fun? Want to bring the community together? Consider becoming an event planner!',
+        icon: 'material-symbols:calendar-today',
+      },
+    ]}
+  >
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Features2>
+</Layout>
