@@ -2,6 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import HeroText from '~/components/widgets/HeroText.astro';
 import Features2 from '~/components/widgets/Features2.astro';
+import Stats from '~/components/widgets/Stats.astro';
 
 const metadata = {
   title: 'Staff Team',
@@ -17,6 +18,7 @@ const metadata = {
     title="Motor Maven Staff Team"
     subtitle="The crew of dedicated folk keeping motormaven running"
   />
+  <Stats id="stats" countUp stats={[{ title: 'Currently-Active Staff Members', amount: '17' }]} />
   <Features2
     id="features"
     items={[
