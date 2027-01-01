@@ -33,7 +33,7 @@ export const headerData = {
     },
     {
       text: 'Gallery',
-      href: getPermalink('https://motormaven-gallery.vercel.app/'),
+      href: getPermalink('https://gallery.motormaven.us/'),
     },
     {
       text: 'Staff',
@@ -87,7 +87,7 @@ export const footerData = {
       links: [
         { text: 'Discord', href: getPermalink('https://discord.gg/motormaven') },
         { text: 'Radio', href: getPermalink('https://radio.motormaven.us') },
-        { text: 'Gallery', href: getPermalink('https://motormaven-gallery.vercel.app/') },
+        { text: 'Gallery', href: getPermalink('https://gallery.motormaven.us/') },
       ],
     },
   ],
