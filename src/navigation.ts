@@ -92,6 +92,12 @@ export const footerData = {
         { text: 'Discord', href: getPermalink('https://discord.gg/motormaven') },
         { text: 'Radio', href: getPermalink('https://radio.motormaven.us') },
         { text: 'Gallery', href: getPermalink('https://gallery.motormaven.us/') },
+        {
+          text: 'Download Modpack',
+          href: getPermalink(
+            'https://github.com/Motor-Maven/website/releases/download/Modpack-1.0/MotorMavenModpack-v1.0.zip'
+          ),
+        },
       ],
     },
   ],
