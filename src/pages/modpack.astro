@@ -1,0 +1,129 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import Prices from '~/components/widgets/Pricing.astro';
+import Comparison from '~/components/widgets/Comparison.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Modded Server',
+  description: "Information and download link for MM's modded server",
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- HeroText Widget ******************* -->
+
+  <HeroText tagline="A whole new experience" title="Motor Maven Modded Server" subtitle="Download the pack and enjoy" />
+
+  <!-- Steps Widget ****************** -->
+
+  <Steps
+    title="One file, everything you need"
+    tagline="simplified process"
+    isReversed={true}
+    items={[
+      {
+        title: 'Download',
+        description: '<span style="color:white;">Download</span> the modpack from the button below',
+        icon: 'tabler:number-1',
+      },
+      {
+        title: 'Open Folder',
+        description:
+          'In your steam library, right-click on motortown and select "Manage -> <span style="color:white;">Browse local files</span>"',
+        icon: 'tabler:number-2',
+      },
+      {
+        title: 'Navigate',
+        description: 'Navigate to the following folder: <span style="color:white;">MotorTown/Content/Paks</span>',
+        icon: 'tabler:number-3',
+      },
+      {
+        title: 'Extract',
+        description:
+          'Open the .zip you downloaded and extract <span style="color:white;">all the .pak files</span> into the folder',
+        icon: 'tabler:number-4',
+      },
+      {
+        title: 'Setup Game',
+        description:
+          'Open the game and click the "<span style="color:white;">Mods [Review]</span>" button, and enable all the mods. Then <span style="color:white;">restart your game</span>.',
+        icon: 'tabler:number-5',
+      },
+      {
+        title: 'Play',
+        description:
+          'Hop on the server! The name is "<span style="color:white;">[US2] Motor Maven | https://discord.gg/motormaven</span>"',
+        icon: 'tabler:number-6',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1536816579748-4ecb3f03d72a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
+      alt: 'Steps image',
+    }}
+  />
+
+  <!-- CallToAction Widget *********** -->
+
+  <CallToAction
+    title="Ready to boost your projects?"
+    subtitle="Join our community of satisfied customers who have transformed their work with our templates."
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Get started now',
+        href: '/',
+      },
+    ]}
+  />
+
+  <!-- FAQs Widget ******************* -->
+
+  <FAQs
+    title="FAQ"
+    subtitle=""
+    columns={1}
+    items={[
+      {
+        title: 'Can I install the mods manually?',
+        description: `
+    Absolutely, the modlist is below with links to their Nexus pages.
+    <ul class="list-disc pl-6 mt-3 space-y-1">
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/34" target="_blank" rel="noopener">Maja's Detail Works</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/196" target="_blank" rel="noopener">Slide Industries Attachments</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/231" target="_blank" rel="noopener">Slides Recreational Vehicles</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/230" target="_blank" rel="noopener">Slides Community Square</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/97" target="_blank" rel="noopener">Proxys Oversize Cargo</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/138" target="_blank" rel="noopener">ProxyTechWheels</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/164" target="_blank" rel="noopener">ProxyTechDuallys</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/214" target="_blank" rel="noopener">ProxyTechTrailers</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/222" target="_blank" rel="noopener">ProxyTechRealisticCargoLoading</a></li>
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/285" target="_blank" rel="noopener">ProxyTechEmergencyServices</a></li>
+      <br>We also include a client-side mod in our zip. This is optional and not required to play on the server:
+      <li><a class="text-primary underline" href="https://www.nexusmods.com/motortownbehindthewheel/mods/188" target="_blank" rel="noopener">Better Chat</a></li>
+
+    </ul>
+  `,
+      },
+      {
+        title: 'Can I use mods not on the list?',
+        description: `
+        Unfortunately, we don't allow the use of other mods besides what is on the list with the following exceptions:
+        <ul class="list-disc pl-6 mt-3 space-y-1">
+          <li>Mods that only modify graphics</li>
+          <li>Mods that only modify sound/music</li>
+          <li>Siggy's Silent Sirens</li>
+    </ul>`,
+      },
+      {
+        title: 'Can I switch between servers?',
+        description:
+          "Certainly! You can easily switch between servers any time. Be advised however, that you won't be able to spawn in modded vehicles on the vanilla server",
+      },
+    ]}
+  />
+</Layout>

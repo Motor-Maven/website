@@ -39,6 +39,10 @@ export const headerData = {
       text: 'Staff',
       href: getPermalink('/staff'),
     },
+    {
+      text: 'Modpack',
+      href: getPermalink('/modpack'),
+    },
     // {
     //   text: 'Blog',
     //   links: [
