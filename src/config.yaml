@@ -10,7 +10,7 @@ site:
 metadata:
   title:
     default: Motor Maven
-    template: '%s — AstroWind'
+    template: '%s — MotorMaven'
   description: 'Server and community for MotorTown: Behind the Wheel'
   robots:
     index: true
