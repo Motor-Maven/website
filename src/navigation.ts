@@ -95,7 +95,7 @@ export const footerData = {
         {
           text: 'Download Modpack',
           href: getPermalink(
-            'https://github.com/Motor-Maven/website/releases/download/Modpack-1.0/MotorMavenModpack-v1.0.zip'
+            'https://github.com/Motor-Maven/website/releases/download/Modpack/MotorMavenModpack-v1.1.zip'
           ),
         },
       ],
